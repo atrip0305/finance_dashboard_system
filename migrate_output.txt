@@ -1,0 +1,47 @@
+﻿node.exe : Loaded 
+Prisma config from 
+prisma.config.ts.
+At line:1 char:1
++ & "C:\Program Fil
+es\nodejs/node.exe"
+ "C:\Program Files\
+nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
+    + CategoryInfo 
+             : 
+NotSpeci    fied: 
+(Loaded Pri    sma 
+c...isma.conf    
+ig.ts.:String) []  
+  , RemoteException
+    + 
+FullyQualifiedE    
+rrorId : NativeCo  
+  mmandError
+ 
+
+Prisma schema 
+loaded from prisma\
+schema.prisma.
+Datasource "db": PostgreSQL database "finance_db", schema "public" at "localhost:5432"
+
+Error: P1000: 
+Authentication 
+failed against 
+database server, 
+the provided 
+database 
+credentials for 
+`user` are not 
+valid.
+
+Please make sure 
+to provide valid 
+database 
+credentials for 
+the database 
+server at the 
+configured address.
